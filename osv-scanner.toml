@@ -1,5 +1,0 @@
-# Approved on 2026-11-05; review when Expo SDK 57 replaces deepmerge.
-[[IgnoredVulns]]
-id = "GHSA-gcqx-w48m-w2h4"
-ignoreUntil = 2027-05-05
-reason = "The repository maintainer accepted this risk on 2026-11-05. deepmerge 4.3.1 has no patched release. Expo SDK 57 uses it in actual config and config-plugin merges, so prototype poisoning of returned config objects remains possible with untrusted merge inputs. The repository maintainer will re-evaluate by 2027-05-05 or when a compatible upstream replacement ships."
