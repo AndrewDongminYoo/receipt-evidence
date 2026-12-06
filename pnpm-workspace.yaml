@@ -13,7 +13,7 @@ overrides:
   # Fingerprint 0.20.17 no longer depends on glob but still requests minimatch
   # 10, which has no patched release; its consumer regression covers ignore
   # matching and directory pruning across this major-version boundary.
-  "@expo/fingerprint@0.20.17>minimatch": 11.0.5 # GHSA-g3hv-75wg-m249
+  "@expo/fingerprint@0.20.17>minimatch": ^11.0.8 # GHSA-g3hv-75wg-m249 + GHSA-c859-jr93-m5j4 + GHSA-cf2h-pxjq-68xw + GHSA-hqmv-qgp3-jx75
   "@xmldom/xmldom@0.8": ^0.8.15 # GHSA-6gmq-8vp8-gcm6
   "@xmldom/xmldom@0.9": ^0.9.12 # GHSA-6gmq-8vp8-gcm6
   # uuid: no patch exists inside the 7.x line (fixed only from 11.1.1). Forced up

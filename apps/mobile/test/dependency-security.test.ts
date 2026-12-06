@@ -60,7 +60,7 @@ function assertGraphSecurity(graph: ReturnType<typeof readGraph>) {
     if (!match) continue;
     const [, name, major, minor, patch] = match;
     const version = [Number(major), Number(minor), Number(patch)];
-    const minimum = name === "zod" ? [4, 6, 6] : name === "glob" ? [14, 0, 2] : [11, 0, 1];
+    const minimum = name === "zod" ? [4, 6, 6] : name === "glob" ? [14, 0, 2] : [11, 0, 8];
     assert.ok(
       version[0] > minimum[0] ||
         (version[0] === minimum[0] &&
